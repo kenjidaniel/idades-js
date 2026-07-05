@@ -1,0 +1,2 @@
+let horaAtual = 6 
+
